@@ -66,6 +66,9 @@ you can even use `npx` to view this list of `awesome-npx` tools:
 ### [strip-ansi-cli](https://github.com/chalk/strip-ansi-cli) - remove terminal color codes from piped text
 `echo -e "\033[33m hello" | npx strip-ansi-cli`
 
+### [pawmode](https://github.com/daxaur/openpaw) - turn Claude Code into a personal assistant with skills for email, calendar, Spotify, smart home and more
+`npx pawmode`
+
 
 ## 🐢🚀 node.js development
 
